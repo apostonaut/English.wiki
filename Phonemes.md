@@ -1,11 +1,12 @@
 **Youtube Links:**
+
 [Monophthongs](https://www.youtube.com/watch?v=kw18P_ggt4g)
 
 [Diphthongs](https://www.youtube.com/watch?v=X8GKVbZph9I)
 
-Consonants: `https://www.youtube.com/watch?v=BBhrpu-3fIE`
+[Consonants 1](https://www.youtube.com/watch?v=BBhrpu-3fIE)
 
-`https://www.youtube.com/watch?v=16zZrHsb_z0`
+[Consonants 2](https://www.youtube.com/watch?v=16zZrHsb_z0)
 
 
 

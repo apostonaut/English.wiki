@@ -1,5 +1,6 @@
 **Youtube Links:**
-
+Monophthongs: `https://www.youtube.com/watch?v=kw18P_ggt4g`
+Diphthongs: `https://www.youtube.com/watch?v=X8GKVbZph9I`
 
 
 

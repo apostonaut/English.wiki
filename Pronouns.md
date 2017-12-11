@@ -1,6 +1,9 @@
-**SUBJECT PRONOUNS:**
-
+**PRONOUNS (GENERAL):**
 [SHE/HE/HER/HIS ](https://www.youtube.com/watch?v=_IK_0sIsfxg&t=115s)
+
+[Subject and object pronouns in English](https://www.youtube.com/watch?v=XUIL5mFH5y4)
+
+**SUBJECT PRONOUNS:**
 
 [subjective pronouns: I, You, He, She, It, We, They.](https://www.youtube.com/watch?v=TOixidGqEeY)
 

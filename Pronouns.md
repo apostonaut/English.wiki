@@ -30,8 +30,13 @@
 
 ["Mine and Yours" - Rockin' English (just for fun)](https://www.youtube.com/watch?v=euQWu0tQW14)
 
+**REFLEXIVE PRONOUNS:**
 
+[Khan Academy: Reflexive pronouns](https://www.youtube.com/watch?v=Zoh8XpfcF-c)
 
+[MYSELF, YOURSELF: Introduction to Reflexive Pronouns in English](https://www.youtube.com/watch?v=g44a-UlPc8Y)
+
+[4 Grammar Mistakes: MYSELF, YOURSELF and Other Reflexive Pronouns](https://www.youtube.com/watch?v=mQeK0jBkves)
 
 ![](https://github.com/apostonaut/English/blob/master/use_of_pronouns.jpg)
 

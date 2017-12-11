@@ -22,8 +22,13 @@
 
 [ Possessive Adjectives and Pronouns](https://www.youtube.com/watch?v=XdkQNkIL6uc)
 
+**POSSESIVE PRONOUNS:**
 
-Pronouns:
+[Possessive Pronouns](https://www.youtube.com/watch?v=YzInQMQ7hWE)
+
+
+
+
 
 ![](https://github.com/apostonaut/English/blob/master/use_of_pronouns.jpg)
 

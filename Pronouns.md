@@ -2,6 +2,8 @@
 
 [subjective pronouns: I, You, He, She, It, We, They.](https://www.youtube.com/watch?v=TOixidGqEeY)
 
+[Subject Pronouns (I, you, he, she, it, we, they)](https://www.youtube.com/watch?v=49fFtDu_I0o)
+
 
 
 

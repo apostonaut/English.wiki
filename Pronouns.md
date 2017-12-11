@@ -16,6 +16,11 @@
 
 [Object Pronouns ](https://www.youtube.com/watch?v=_ZKd3gnobao)
 
+**POSSESIVE ADJECTIVES:**
+
+[English Grammar: Possessive Adjectives](https://www.youtube.com/watch?v=oBYfoG5wBP8)
+
+[ Possessive Adjectives and Pronouns](https://www.youtube.com/watch?v=XdkQNkIL6uc)
 
 
 Pronouns:

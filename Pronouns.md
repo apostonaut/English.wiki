@@ -1,5 +1,7 @@
 [SHE/HE/HER/HIS ](https://www.youtube.com/watch?v=_IK_0sIsfxg&t=115s)
 
+[subjective pronouns: I, You, He, She, It, We, They.](https://www.youtube.com/watch?v=TOixidGqEeY)
+
 
 
 

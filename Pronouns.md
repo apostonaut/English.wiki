@@ -26,6 +26,8 @@
 
 [Possessive Pronouns](https://www.youtube.com/watch?v=YzInQMQ7hWE)
 
+[Khan Academy: Possessive pronouns ](https://www.youtube.com/watch?v=bhzh8VDykc4)
+
 ["Mine and Yours" - Rockin' English (just for fun)](https://www.youtube.com/watch?v=euQWu0tQW14)
 
 

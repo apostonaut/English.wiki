@@ -4,6 +4,8 @@
 
 [Subject and object pronouns in English](https://www.youtube.com/watch?v=XUIL5mFH5y4)
 
+[Khan academy: subject and object pronouns](https://www.youtube.com/watch?v=q5HmV3Czl6g)
+
 **SUBJECT PRONOUNS:**
 
 [subjective pronouns: I, You, He, She, It, We, They.](https://www.youtube.com/watch?v=TOixidGqEeY)
